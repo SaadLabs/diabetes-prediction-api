@@ -8,7 +8,7 @@ from app.schemas import PatientData
 
 
 # Locate the project's root directory
-ROOT_DIR = Path(__file__).resolve().parents[2]
+ROOT_DIR = Path(__file__).resolve().parents[1]
 MODEL_DIR = ROOT_DIR / "models"
 
 # Load trained model and scaler
